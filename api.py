@@ -8,7 +8,7 @@ from flask import Flask, request, jsonify, Response
 app = Flask(__name__)
 
 # ---------------- CONFIG ----------------
-VALID_KEY = "chxprm456"
+VALID_KEY = "rehu"
 
 def check_key():
     key = request.args.get("key")
